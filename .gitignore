@@ -1,0 +1,9 @@
+
+
+myshell
+*.o
+*.exe
+log.txt
+out.txt
+hits.txt
+ 
